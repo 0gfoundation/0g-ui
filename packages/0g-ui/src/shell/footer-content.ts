@@ -107,7 +107,7 @@ export const FOOTER_CONTENT: FooterContent = {
   socials: [
     { network: "linkedin", href: "https://www.linkedin.com/company/0g-labs/" },
     { network: "x", href: "https://x.com/0G_labs" },
-    { network: "discord", href: "https://discord.com/invite/0glabs" },
+    { network: "discord", href: "https://discord.gg/Mc6WUTe9Y8" },
     { network: "github", href: "https://github.com/0gfoundation" },
     { network: "telegram", href: "https://t.me/zgcommunity" },
     { network: "youtube", href: "https://www.youtube.com/@0G_Labs" },
